@@ -7,8 +7,8 @@ In simulation, the PID settled a 10,000 RPM step in **4.1 s**, while the origina
 ![Simulated engine speed and fuel pump pulse for the original controller and the new PID](docs/result.png)
 
 ## Results
-
-![Simulated 30,000 → 40,000 RPM step, with a 2,000 RPM load disturbance at 25 s](docs/Table.png)
+Simulated 30,000 → 40,000 RPM step, with a 2,000 RPM load disturbance at 25 s:
+![Table](docs/Table.png)
 ## What I found in the original controller
 
 - Described as P-only, but each step is added to the pump level, so it **behaves as integral-only control** and responds slowly.
