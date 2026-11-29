@@ -63,4 +63,4 @@ Change the gains or slew limit at the top of `ecu/pump_pid.h`, or the test scena
 
 ## Full report
 
-See [`docs/PIDEthanJiang20261129.pdf`](docs/PIDEthanJiang20261129.pdf).
+See [`docs/PIDEthanJiang20261129.docx`](docs/PIDEthanJiang20261129.docx).
