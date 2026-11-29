@@ -8,12 +8,7 @@ In simulation, the PID settled a 10,000 RPM step in **4.1 s**, while the origina
 
 ## Results
 
-Simulated 30,000 → 40,000 RPM step, with a 2,000 RPM load disturbance at 25 s:
-
-| Controller | Settle time (±200 RPM) | Overshoot | Peak pump pulse | Disturbance dip |
-| Original controller | not settled after 24 s | 0 RPM | 1,470 µs | 2,513 RPM |
-| New PID | 4.12 s | 16 RPM | 1,555 µs | 460 RPM |
-
+![Simulated 30,000 → 40,000 RPM step, with a 2,000 RPM load disturbance at 25 s](docs/Table.png)
 ## What I found in the original controller
 
 - Described as P-only, but each step is added to the pump level, so it **behaves as integral-only control** and responds slowly.
