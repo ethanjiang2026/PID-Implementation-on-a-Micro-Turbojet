@@ -3,7 +3,7 @@
 #include <math.h>
 
 #define PC_SIMULATION
-#include "pump_pid.h"
+#include "../ecu/pump_pid.h"
 
 //Simulation parameters
 #define SIM_LENGTH_S      40.0   
